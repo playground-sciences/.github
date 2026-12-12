@@ -1,4 +1,4 @@
-# Playground Sciences
+# <img src="https://raw.githubusercontent.com/playground-sciences/.github/main/profile/playground-sciences-logo.png" alt="Playground Sciences" width="480">
 
 **Your data is a playground. We help you write the rules of the sandbox.**
 
